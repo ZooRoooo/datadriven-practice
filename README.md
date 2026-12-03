@@ -13,7 +13,7 @@ Scored work from [DataDriven](https://datadriven.io/u/modern_shadow_4058), commi
 | [Ghost Products](./practice/spark/ghost-products) | Spark | Medium | 2026-11-24 |
 | [Deep Pockets](./practice/spark/deep-pockets) | Spark | Medium | 2026-11-23 |
 | [Successful Build Duration by Repository](./practice/spark/successful-build-duration-by-repository) | Spark | Medium | 2026-11-21 |
-| [Above the Fold](./practice/spark/above-the-fold) | Spark | Hard | 2026-11-20 |
+| [Above the Fold](./practice/spark/above-the-fold) | Spark | Easy | 2026-11-20 |
 | [Actually Available](./practice/spark/actually-available) | Spark | Easy | 2026-11-20 |
 | [Alert Count by Severity Tier](./practice/sql/alert-count-by-severity-tier) | SQL | Medium | 2026-10-26 |
 | [Sirens and Smoke](./practice/sql/sirens-and-smoke) | SQL | Easy | 2026-10-24 |
