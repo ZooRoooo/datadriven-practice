@@ -38,7 +38,7 @@ Scored work from [DataDriven](https://datadriven.io/u/modern_shadow_4058), commi
 | [Errors With Service Health](./practice/sql/errors-with-service-health) | SQL | Easy | 2026-09-15 |
 | [The Loudest Failures](./practice/sql/the-loudest-failures) | SQL | Medium | 2026-09-15 |
 | [Top Repos by Successful Builds](./practice/sql/top-repos-by-successful-builds) | SQL | Medium | 2026-09-13 |
-| [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Easy | 2026-09-13 |
+| [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-09-13 |
 | [The Switchboard](./practice/sql/the-switchboard) | SQL | Hard | 2026-09-12 |
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-09-12 |
 | [The Loudest Neighbor](./practice/sql/the-loudest-neighbor) | SQL | Easy | 2026-09-12 |
