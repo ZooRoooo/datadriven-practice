@@ -2,7 +2,7 @@
 
 *Token scopes need to be in the right sequence before the audit.*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/the_compliance_order)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/the_compliance_order)
 
 ## How it went
 
