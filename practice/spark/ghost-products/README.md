@@ -2,7 +2,7 @@
 
 *Listed but never sold. The shelves collect dust.*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/ghost_products)
+[Spark · Easy · on DataDriven](https://datadriven.io/problems/ghost_products)
 
 ## How it went
 

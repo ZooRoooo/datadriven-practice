@@ -12,7 +12,7 @@ Scored work from [DataDriven](https://datadriven.io/u/modern_shadow_4058), commi
 | [Active Campaigns](./practice/spark/active-campaigns) | Spark | Easy | 2026-12-04 |
 | [Content Viewer Penetration](./practice/spark/content-viewer-penetration) | Spark | Easy | 2026-11-28 |
 | [Daily Session and User Counts](./practice/spark/daily-session-and-user-counts) | Spark | Medium | 2026-11-25 |
-| [Ghost Products](./practice/spark/ghost-products) | Spark | Medium | 2026-11-24 |
+| [Ghost Products](./practice/spark/ghost-products) | Spark | Easy | 2026-11-24 |
 | [Deep Pockets](./practice/spark/deep-pockets) | Spark | Easy | 2026-11-23 |
 | [Successful Build Duration by Repository](./practice/spark/successful-build-duration-by-repository) | Spark | Hard | 2026-11-21 |
 | [Above the Fold](./practice/spark/above-the-fold) | Spark | Medium | 2026-11-20 |
