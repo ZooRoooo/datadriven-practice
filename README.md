@@ -9,7 +9,7 @@ Scored work from [DataDriven](https://datadriven.io/u/modern_shadow_4058), commi
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
 | [Trim Search Terms Left](./practice/spark/trim-search-terms-left) | Spark | Easy | 2026-12-05 |
-| [Active Campaigns](./practice/spark/active-campaigns) | Spark | Easy | 2026-12-04 |
+| [Active Campaigns](./practice/spark/active-campaigns) | Spark | Hard | 2026-12-04 |
 | [Content Viewer Penetration](./practice/spark/content-viewer-penetration) | Spark | Medium | 2026-11-28 |
 | [Daily Session and User Counts](./practice/spark/daily-session-and-user-counts) | Spark | Easy | 2026-11-25 |
 | [Ghost Products](./practice/spark/ghost-products) | Spark | Easy | 2026-11-24 |
