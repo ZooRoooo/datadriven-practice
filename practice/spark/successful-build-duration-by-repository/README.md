@@ -2,7 +2,7 @@
 
 *CI throughput, repo by repo.*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/successful_build_duration_by_repository)
+[Spark · Hard · on DataDriven](https://datadriven.io/problems/successful_build_duration_by_repository)
 
 ## How it went
 
