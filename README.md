@@ -22,7 +22,7 @@ Scored work from [DataDriven](https://datadriven.io/u/modern_shadow_4058), commi
 | [The Compliance Order](./practice/spark/the-compliance-order) | Spark | Easy | 2026-10-24 |
 | [Trim Endpoints Right](./practice/sql/trim-endpoints-right) | SQL | Easy | 2026-10-23 |
 | [Product Name Letter Replace](./practice/sql/product-name-letter-replace) | SQL | Easy | 2026-10-23 |
-| [High-Output Creators](./practice/sql/high-output-creators) | SQL | Easy | 2026-10-23 |
+| [High-Output Creators](./practice/sql/high-output-creators) | SQL | Medium | 2026-10-23 |
 | [Normalization Tradeoffs in Practice](./practice/sql/normalization-tradeoffs-in-practice) | SQL | Easy | 2026-10-23 |
 | [Before They Walk](./practice/sql/before-they-walk) | SQL | Medium | 2026-10-22 |
 | [Cheapest Cost Per Region](./practice/spark/cheapest-cost-per-region) | Spark | Easy | 2026-10-13 |
