@@ -41,7 +41,7 @@ Scored work from [DataDriven](https://datadriven.io/u/modern_shadow_4058), commi
 | [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Easy | 2026-09-13 |
 | [The Switchboard](./practice/sql/the-switchboard) | SQL | Medium | 2026-09-12 |
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-09-12 |
-| [The Loudest Neighbor](./practice/sql/the-loudest-neighbor) | SQL | Hard | 2026-09-12 |
+| [The Loudest Neighbor](./practice/sql/the-loudest-neighbor) | SQL | Easy | 2026-09-12 |
 | [Non-Trivial Fatal Errors](./practice/sql/non-trivial-fatal-errors) | SQL | Medium | 2026-09-11 |
 | [Views by Content Type](./practice/sql/views-by-content-type) | SQL | Easy | 2026-09-10 |
 
