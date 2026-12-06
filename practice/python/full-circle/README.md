@@ -2,7 +2,7 @@
 
 *Follow the chain long enough and it might loop back.*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/full_circle)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/full_circle)
 
 ## How it went
 
