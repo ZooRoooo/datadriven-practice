@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/modern_shadow_4058), commi
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Activity Histogram](./practice/spark/activity-histogram) | Spark | Easy | 2026-12-08 |
 | [Active Duo](./practice/spark/active-duo) | Spark | Easy | 2026-12-06 |
 | [Bargains and Budget-Busters](./practice/spark/bargains-and-budget-busters) | Spark | Hard | 2026-12-06 |
 | [Trim Search Terms Left](./practice/spark/trim-search-terms-left) | Spark | Easy | 2026-12-05 |
