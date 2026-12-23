@@ -9,7 +9,7 @@ Scored work from [DataDriven](https://datadriven.io/u/modern_shadow_4058), commi
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
 | [Past the Threshold](./practice/spark/past-the-threshold) | Spark | Easy | 2026-12-15 |
-| [Activity Histogram](./practice/spark/activity-histogram) | Spark | Easy | 2026-12-08 |
+| [Strangers and Regulars](./practice/spark/strangers-and-regulars) | Spark | Easy | 2026-12-08 |
 | [Active Duo](./practice/spark/active-duo) | Spark | Easy | 2026-12-06 |
 | [Bargains and Budget-Busters](./practice/spark/bargains-and-budget-busters) | Spark | Hard | 2026-12-06 |
 | [Before the First Word](./practice/spark/before-the-first-word) | Spark | Easy | 2026-12-05 |
