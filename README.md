@@ -24,7 +24,7 @@ Scored work from [DataDriven](https://datadriven.io/u/modern_shadow_4058), commi
 | [Nobody's Pager](./practice/sql/nobody-s-pager) | SQL | Easy | 2026-10-26 |
 | [Sirens and Smoke](./practice/sql/sirens-and-smoke) | SQL | Hard | 2026-10-24 |
 | [The Compliance Order](./practice/spark/the-compliance-order) | Spark | Medium | 2026-10-24 |
-| [Trim Endpoints Right](./practice/sql/trim-endpoints-right) | SQL | Medium | 2026-10-23 |
+| [Identical Strangers](./practice/sql/identical-strangers) | SQL | Medium | 2026-10-23 |
 | [One Last Look](./practice/sql/one-last-look) | SQL | Easy | 2026-10-23 |
 | [High-Output Creators](./practice/sql/high-output-creators) | SQL | Medium | 2026-10-23 |
 | [Shelf Worth](./practice/sql/shelf-worth) | SQL | Easy | 2026-10-23 |
