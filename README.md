@@ -39,7 +39,7 @@ Scored work from [DataDriven](https://datadriven.io/u/modern_shadow_4058), commi
 | [Annual Cloud Spend](./practice/sql/annual-cloud-spend) | SQL | Easy | 2026-09-17 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-09-17 |
 | [Look But Don't Touch](./practice/sql/look-but-don-t-touch) | SQL | Easy | 2026-09-16 |
-| [Errors With Service Health](./practice/sql/errors-with-service-health) | SQL | Hard | 2026-09-15 |
+| [In Sickness and in Health](./practice/sql/in-sickness-and-in-health) | SQL | Hard | 2026-09-15 |
 | [The Loudest Failures](./practice/sql/the-loudest-failures) | SQL | Medium | 2026-09-15 |
 | [All Green](./practice/sql/all-green) | SQL | Easy | 2026-09-13 |
 | [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-09-13 |
