@@ -27,7 +27,7 @@ Scored work from [DataDriven](https://datadriven.io/u/modern_shadow_4058), commi
 | [Trim Endpoints Right](./practice/sql/trim-endpoints-right) | SQL | Medium | 2026-10-23 |
 | [Product Name Letter Replace](./practice/sql/product-name-letter-replace) | SQL | Easy | 2026-10-23 |
 | [High-Output Creators](./practice/sql/high-output-creators) | SQL | Medium | 2026-10-23 |
-| [Normalization Tradeoffs in Practice](./practice/sql/normalization-tradeoffs-in-practice) | SQL | Easy | 2026-10-23 |
+| [Shelf Worth](./practice/sql/shelf-worth) | SQL | Easy | 2026-10-23 |
 | [Before They Walk](./practice/sql/before-they-walk) | SQL | Medium | 2026-10-22 |
 | [A Low Bar](./practice/spark/a-low-bar) | Spark | Easy | 2026-10-13 |
 | [The Most Recent Word](./practice/spark/the-most-recent-word) | Spark | Hard | 2026-10-12 |
