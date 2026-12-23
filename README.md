@@ -26,7 +26,7 @@ Scored work from [DataDriven](https://datadriven.io/u/modern_shadow_4058), commi
 | [The Old Ledger](./practice/spark/the-old-ledger) | Spark | Medium | 2026-10-24 |
 | [Identical Strangers](./practice/sql/identical-strangers) | SQL | Medium | 2026-10-23 |
 | [One Last Look](./practice/sql/one-last-look) | SQL | Easy | 2026-10-23 |
-| [High-Output Creators](./practice/sql/high-output-creators) | SQL | Medium | 2026-10-23 |
+| [Sixty Minutes of Fame](./practice/sql/sixty-minutes-of-fame) | SQL | Medium | 2026-10-23 |
 | [Shelf Worth](./practice/sql/shelf-worth) | SQL | Easy | 2026-10-23 |
 | [Before They Walk](./practice/sql/before-they-walk) | SQL | Medium | 2026-10-22 |
 | [A Low Bar](./practice/spark/a-low-bar) | Spark | Easy | 2026-10-13 |
