@@ -23,7 +23,7 @@ Scored work from [DataDriven](https://datadriven.io/u/modern_shadow_4058), commi
 | [Actually Available](./practice/spark/actually-available) | Spark | Easy | 2026-11-20 |
 | [Nobody's Pager](./practice/sql/nobody-s-pager) | SQL | Easy | 2026-10-26 |
 | [Sirens and Smoke](./practice/sql/sirens-and-smoke) | SQL | Hard | 2026-10-24 |
-| [The Compliance Order](./practice/spark/the-compliance-order) | Spark | Medium | 2026-10-24 |
+| [The Old Ledger](./practice/spark/the-old-ledger) | Spark | Medium | 2026-10-24 |
 | [Identical Strangers](./practice/sql/identical-strangers) | SQL | Medium | 2026-10-23 |
 | [One Last Look](./practice/sql/one-last-look) | SQL | Easy | 2026-10-23 |
 | [High-Output Creators](./practice/sql/high-output-creators) | SQL | Medium | 2026-10-23 |
