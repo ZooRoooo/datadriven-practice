@@ -46,7 +46,7 @@ Scored work from [DataDriven](https://datadriven.io/u/modern_shadow_4058), commi
 | [The Switchboard](./practice/sql/the-switchboard) | SQL | Hard | 2026-09-12 |
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-09-12 |
 | [The Loudest Neighbor](./practice/sql/the-loudest-neighbor) | SQL | Easy | 2026-09-12 |
-| [Non-Trivial Fatal Errors](./practice/sql/non-trivial-fatal-errors) | SQL | Medium | 2026-09-11 |
+| [Famous Last Words](./practice/sql/famous-last-words) | SQL | Medium | 2026-09-11 |
 | [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-09-10 |
 
 <!-- datadriven:index:end -->
