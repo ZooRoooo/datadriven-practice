@@ -1,8 +1,8 @@
-# The Most Recent Word
+# The Last Inspection
 
-*Every table keeps a record. Only the latest verdict still speaks.*
+*All 40 checks happened in May*
 
-[Spark · Hard · on DataDriven](https://datadriven.io/problems/the_most_recent_word)
+[Spark · Hard · on DataDriven](https://datadriven.io/problems/the_last_inspection)
 
 ## How it went
 
