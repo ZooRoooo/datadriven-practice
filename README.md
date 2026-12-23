@@ -29,7 +29,7 @@ Scored work from [DataDriven](https://datadriven.io/u/modern_shadow_4058), commi
 | [High-Output Creators](./practice/sql/high-output-creators) | SQL | Medium | 2026-10-23 |
 | [Normalization Tradeoffs in Practice](./practice/sql/normalization-tradeoffs-in-practice) | SQL | Easy | 2026-10-23 |
 | [Before They Walk](./practice/sql/before-they-walk) | SQL | Medium | 2026-10-22 |
-| [Cheapest Cost Per Region](./practice/spark/cheapest-cost-per-region) | Spark | Easy | 2026-10-13 |
+| [A Low Bar](./practice/spark/a-low-bar) | Spark | Easy | 2026-10-13 |
 | [The Most Recent Word](./practice/spark/the-most-recent-word) | Spark | Hard | 2026-10-12 |
 | [Three Days Short](./practice/spark/three-days-short) | Spark | Medium | 2026-10-12 |
 | [Full Circle](./practice/python/full-circle) | Python | Hard | 2026-09-30 |
