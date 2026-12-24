@@ -14,7 +14,7 @@ Scored work from [DataDriven](https://datadriven.io/u/modern_shadow_4058), commi
 | [Bargains and Budget-Busters](./practice/spark/bargains-and-budget-busters) | Spark | Hard | 2026-12-06 |
 | [Before the First Word](./practice/spark/before-the-first-word) | Spark | Easy | 2026-12-05 |
 | [Seen Enough](./practice/spark/seen-enough) | Spark | Hard | 2026-12-04 |
-| [Content Viewer Penetration](./practice/spark/content-viewer-penetration) | Spark | Medium | 2026-11-28 |
+| [The Whole Audience](./practice/spark/the-whole-audience) | Spark | Medium | 2026-11-28 |
 | [Crowd Size](./practice/spark/crowd-size) | Spark | Easy | 2026-11-25 |
 | [Ghost Products](./practice/spark/ghost-products) | Spark | Easy | 2026-11-24 |
 | [Deep Pockets](./practice/spark/deep-pockets) | Spark | Easy | 2026-11-23 |
