@@ -36,7 +36,7 @@ Scored work from [DataDriven](https://datadriven.io/u/modern_shadow_4058), commi
 | [The Address Surgeon](./practice/python/the-address-surgeon) | Python | Hard | 2026-09-30 |
 | [The First Encounter](./practice/python/the-first-encounter) | Python | Easy | 2026-09-26 |
 | [Parallel Traces](./practice/sql/parallel-traces) | SQL | Hard | 2026-09-18 |
-| [Annual Cloud Spend](./practice/sql/annual-cloud-spend) | SQL | Easy | 2026-09-17 |
+| [The Cloud Years](./practice/sql/the-cloud-years) | SQL | Easy | 2026-09-17 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-09-17 |
 | [Look But Don't Touch](./practice/sql/look-but-don-t-touch) | SQL | Easy | 2026-09-16 |
 | [In Sickness and in Health](./practice/sql/in-sickness-and-in-health) | SQL | Hard | 2026-09-15 |
