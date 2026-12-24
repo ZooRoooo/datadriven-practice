@@ -18,7 +18,7 @@ Scored work from [DataDriven](https://datadriven.io/u/modern_shadow_4058), commi
 | [Crowd Size](./practice/spark/crowd-size) | Spark | Easy | 2026-11-25 |
 | [Ghost Products](./practice/spark/ghost-products) | Spark | Easy | 2026-11-24 |
 | [Deep Pockets](./practice/spark/deep-pockets) | Spark | Easy | 2026-11-23 |
-| [Successful Build Duration by Repository](./practice/spark/successful-build-duration-by-repository) | Spark | Hard | 2026-11-21 |
+| [The Price of Green](./practice/spark/the-price-of-green) | Spark | Hard | 2026-11-21 |
 | [Above the Fold](./practice/spark/above-the-fold) | Spark | Medium | 2026-11-20 |
 | [Actually Available](./practice/spark/actually-available) | Spark | Easy | 2026-11-20 |
 | [Nobody's Pager](./practice/sql/nobody-s-pager) | SQL | Easy | 2026-10-26 |
