@@ -1,6 +1,6 @@
 # Active Duo
 
-*Shoppers who also browse. The overlap is the insight.*
+*Window shoppers need not apply*
 
 [Spark · Easy · on DataDriven](https://datadriven.io/problems/active_duo)
 
