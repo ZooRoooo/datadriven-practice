@@ -1,6 +1,6 @@
 # Full Circle
 
-*Follow the chain long enough and it might loop back.*
+*They passed the buck too well*
 
 [Python · Hard · on DataDriven](https://datadriven.io/problems/full_circle)
 
