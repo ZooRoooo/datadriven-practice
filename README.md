@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/modern_shadow_4058), commi
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Act Your Age](./practice/spark/act-your-age) | Spark | Easy | 2026-12-27 |
 | [Past the Threshold](./practice/spark/past-the-threshold) | Spark | Easy | 2026-12-15 |
 | [Strangers and Regulars](./practice/spark/strangers-and-regulars) | Spark | Easy | 2026-12-08 |
 | [Active Duo](./practice/spark/active-duo) | Spark | Easy | 2026-12-06 |
