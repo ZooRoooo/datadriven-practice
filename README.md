@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/modern_shadow_4058), commi
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Repeat Offenders](./practice/spark/repeat-offenders) | Spark | Hard | 2027-01-02 |
 | [Loved or Sold](./practice/spark/loved-or-sold) | Spark | Easy | 2027-01-02 |
 | [Act Your Age](./practice/spark/act-your-age) | Spark | Easy | 2026-12-27 |
 | [Past the Threshold](./practice/spark/past-the-threshold) | Spark | Easy | 2026-12-15 |
